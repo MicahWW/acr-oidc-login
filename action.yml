@@ -53,7 +53,7 @@ runs:
             --suffix "${{ inputs.registry-suffix }}"
           )
 
-        accessToken=$(az acr login "${args[@]})"
+        accessToken=$(az acr login "${args[@]}")
 
         echo "::add-mask::${accessToken}"
         echo "REGISTRY_ACCESS_TOKEN=${accessToken}" >> $GITHUB_OUTPUT
