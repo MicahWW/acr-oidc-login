@@ -52,6 +52,7 @@ runs:
           args+=(
             --suffix "${{ inputs.registry-suffix }}"
           )
+        fi
 
         accessToken=$(az acr login "${args[@]}")
 
